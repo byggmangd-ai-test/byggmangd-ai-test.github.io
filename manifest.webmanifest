@@ -1,0 +1,17 @@
+{
+  "name": "ByggMängd AI TEST",
+  "short_name": "ByggMängd TEST",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#a63800",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "/byggmangd-test"
+}
